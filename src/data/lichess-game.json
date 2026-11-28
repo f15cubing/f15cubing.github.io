@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-11-27T16:35:20.111Z",
+  "fetchedAt": "2026-11-28T15:27:32.824Z",
   "game": {
-    "id": "VFOk7jWV",
-    "url": "https://lichess.org/VFOk7jWV",
-    "colour": "white",
+    "id": "lgQhHq23",
+    "url": "https://lichess.org/lgQhHq23",
+    "colour": "black",
     "won": true,
-    "myRating": 1381,
-    "opponent": "SybAIBot",
-    "opponentRating": 1655,
+    "myRating": 1103,
+    "opponent": "BubbleBot2",
+    "opponentRating": 1316,
     "opponentTitle": "BOT",
-    "speed": "bullet",
+    "speed": "blitz",
     "status": "mate",
-    "playedAt": "2026-11-27T13:51:20.460Z",
-    "lastFen": "5Qk1/p4p1p/2p3p1/2B5/2p2P2/N4KP1/P6P/8 b - - 0 1"
+    "playedAt": "2026-11-28T10:04:44.539Z",
+    "lastFen": "r1b3k1/1p1p1p2/1p6/p3p3/5b2/6qK/4n3/8 w - - 6 1"
   }
 }
