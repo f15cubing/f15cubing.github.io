@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-11-30T19:03:53.215Z",
+  "fetchedAt": "2026-12-02T02:15:44.787Z",
   "game": {
-    "id": "rqsuRc1R",
-    "url": "https://lichess.org/rqsuRc1R",
-    "colour": "black",
+    "id": "hN0SgKEl",
+    "url": "https://lichess.org/hN0SgKEl",
+    "colour": "white",
     "won": true,
-    "myRating": 1500,
-    "opponent": "JacksonRussell01",
-    "opponentRating": 1500,
-    "opponentTitle": null,
+    "myRating": 1506,
+    "opponent": "joshsbot",
+    "opponentRating": 1528,
+    "opponentTitle": "BOT",
     "speed": "classical",
-    "status": "resign",
-    "playedAt": "2026-11-30T16:41:49.212Z",
-    "lastFen": "rnbqkb1r/p3pppp/2p4n/1P6/3PP3/1p3N2/5PPP/RNBQKB1R b KQkq - 0 1"
+    "status": "mate",
+    "playedAt": "2026-12-01T12:54:02.737Z",
+    "lastFen": "4r3/8/8/8/R1k3P1/2N1B1K1/2PP1P1P/8 b - - 1 1"
   }
 }
