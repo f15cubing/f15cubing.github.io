@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-04T14:45:58.592Z",
+  "fetchedAt": "2026-12-05T15:33:04.314Z",
   "game": {
-    "id": "6XGg7aWI",
-    "url": "https://lichess.org/6XGg7aWI",
+    "id": "5thf9xdO",
+    "url": "https://lichess.org/5thf9xdO",
     "colour": "white",
     "won": true,
-    "myRating": 1380,
-    "opponent": "plynder-1",
-    "opponentRating": 1477,
+    "myRating": 1234,
+    "opponent": "Trainer-Bot",
+    "opponentRating": 1447,
     "opponentTitle": "BOT",
-    "speed": "bullet",
+    "speed": "rapid",
     "status": "mate",
-    "playedAt": "2026-12-04T11:05:00.897Z",
-    "lastFen": "8/6B1/8/R6K/kP6/6P1/PR4P1/8 b - - 0 1"
+    "playedAt": "2026-12-05T10:16:47.023Z",
+    "lastFen": "Q7/8/8/8/1PK3P1/k1B4P/3P4/8 b - - 12 1"
   }
 }
