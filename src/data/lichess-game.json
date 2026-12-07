@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-06T15:36:50.952Z",
+  "fetchedAt": "2026-12-07T19:09:43.733Z",
   "game": {
-    "id": "hiMWmr4s",
-    "url": "https://lichess.org/hiMWmr4s",
+    "id": "3aFqx4lM",
+    "url": "https://lichess.org/3aFqx4lM",
     "colour": "black",
     "won": true,
-    "myRating": 1513,
-    "opponent": "ZukovJaromir17",
-    "opponentRating": 1485,
-    "opponentTitle": null,
+    "myRating": 1523,
+    "opponent": "michaAmateurBot",
+    "opponentRating": 1691,
+    "opponentTitle": "BOT",
     "speed": "classical",
-    "status": "resign",
-    "playedAt": "2026-12-06T09:04:54.474Z",
-    "lastFen": "7r/pp6/2pp3p/Pknp4/8/4Q1P1/5PKP/1q6 b - - 1 1"
+    "status": "mate",
+    "playedAt": "2026-12-07T07:49:54.390Z",
+    "lastFen": "3k1n2/R3p3/2p5/8/3P4/8/2P2PPP/4r1K1 w - - 0 1"
   }
 }
