@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-08T18:15:31.224Z",
+  "fetchedAt": "2026-12-09T20:49:28.913Z",
   "game": {
-    "id": "qTlB5QhK",
-    "url": "https://lichess.org/qTlB5QhK",
+    "id": "pOy4SiTq",
+    "url": "https://lichess.org/pOy4SiTq",
     "colour": "black",
     "won": true,
-    "myRating": 1092,
-    "opponent": "IrqChess-9",
-    "opponentRating": 3000,
+    "myRating": 1327,
+    "opponent": "maia5",
+    "opponentRating": 1618,
     "opponentTitle": "BOT",
-    "speed": "blitz",
+    "speed": "bullet",
     "status": "mate",
-    "playedAt": "2026-12-08T16:29:54.678Z",
-    "lastFen": "7k/Q6p/8/6p1/8/8/PP3PPP/4r1K1 w - - 0 1"
+    "playedAt": "2026-12-09T16:53:55.977Z",
+    "lastFen": "Q7/1p4kp/3n4/8/8/8/7r/3K2r1 w - - 1 1"
   }
 }
