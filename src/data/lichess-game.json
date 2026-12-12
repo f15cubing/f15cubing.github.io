@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-11T23:22:16.685Z",
+  "fetchedAt": "2026-12-12T22:03:38.004Z",
   "game": {
-    "id": "Oi8e2rEM",
-    "url": "https://lichess.org/Oi8e2rEM",
-    "colour": "white",
+    "id": "Xc6kJNBy",
+    "url": "https://lichess.org/Xc6kJNBy",
+    "colour": "black",
     "won": true,
-    "myRating": 1078,
-    "opponent": "lambdaloopers_bot",
-    "opponentRating": 1399,
+    "myRating": 1318,
+    "opponent": "AnechkaChess",
+    "opponentRating": 1476,
     "opponentTitle": "BOT",
-    "speed": "blitz",
+    "speed": "bullet",
     "status": "outoftime",
-    "playedAt": "2026-12-11T14:25:56.085Z",
-    "lastFen": "5k2/1p3p1p/pq1p2r1/4r1p1/bP2p3/2K5/P3P1PP/2QN1B1R b - - 5 1"
+    "playedAt": "2026-12-12T12:20:55.439Z",
+    "lastFen": "5k2/p1p3p1/6n1/1PnB4/4Rp2/8/6PP/5RK1 w - - 0 1"
   }
 }
