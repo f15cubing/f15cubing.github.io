@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-13T21:26:28.857Z",
+  "fetchedAt": "2026-12-15T01:30:15.167Z",
   "game": {
-    "id": "x5JTyiDH",
-    "url": "https://lichess.org/x5JTyiDH",
+    "id": "5GLLYye3",
+    "url": "https://lichess.org/5GLLYye3",
     "colour": "black",
     "won": true,
-    "myRating": 1229,
-    "opponent": "zenithfrost",
-    "opponentRating": 1601,
+    "myRating": 1334,
+    "opponent": "karl-engine-v1",
+    "opponentRating": 1614,
     "opponentTitle": "BOT",
-    "speed": "rapid",
+    "speed": "bullet",
     "status": "mate",
-    "playedAt": "2026-12-13T11:39:35.190Z",
-    "lastFen": "rnb2k1r/pppp3p/7p/8/2P5/8/PPP3PP/2K1q3 w - - 1 1"
+    "playedAt": "2026-12-14T08:00:46.861Z",
+    "lastFen": "4k3/pp2p1bp/4K2p/PP2r3/5r2/8/8/8 w - - 0 1"
   }
 }
