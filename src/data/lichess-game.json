@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-16T02:16:01.803Z",
+  "fetchedAt": "2026-12-16T17:09:21.577Z",
   "game": {
-    "id": "KBEzXoyG",
-    "url": "https://lichess.org/KBEzXoyG",
+    "id": "kyvBPYLp",
+    "url": "https://lichess.org/kyvBPYLp",
     "colour": "black",
     "won": true,
-    "myRating": 1765,
-    "opponent": "chessx2016",
-    "opponentRating": 1701,
-    "opponentTitle": null,
-    "speed": "correspondence",
-    "status": "resign",
-    "playedAt": "2026-12-15T08:43:57.006Z",
-    "lastFen": "3r1Q2/pp1k1p2/7B/8/8/2P3P1/q4PKP/8 w - - 8 1"
+    "myRating": 1344,
+    "opponent": "turochamp-2ply",
+    "opponentRating": 1541,
+    "opponentTitle": "BOT",
+    "speed": "bullet",
+    "status": "mate",
+    "playedAt": "2026-12-16T09:39:44.681Z",
+    "lastFen": "1r1k1b2/p5p1/5p2/P7/1p1p3r/5P1b/2P4q/R3QK2 w - - 4 1"
   }
 }
