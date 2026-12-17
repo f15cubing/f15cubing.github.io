@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-16T17:09:21.577Z",
+  "fetchedAt": "2026-12-17T12:56:45.725Z",
   "game": {
-    "id": "kyvBPYLp",
-    "url": "https://lichess.org/kyvBPYLp",
+    "id": "3nJYOZM1",
+    "url": "https://lichess.org/3nJYOZM1",
     "colour": "black",
     "won": true,
-    "myRating": 1344,
-    "opponent": "turochamp-2ply",
-    "opponentRating": 1541,
+    "myRating": 1190,
+    "opponent": "nanoDanya",
+    "opponentRating": 1626,
     "opponentTitle": "BOT",
-    "speed": "bullet",
+    "speed": "rapid",
     "status": "mate",
-    "playedAt": "2026-12-16T09:39:44.681Z",
-    "lastFen": "1r1k1b2/p5p1/5p2/P7/1p1p3r/5P1b/2P4q/R3QK2 w - - 4 1"
+    "playedAt": "2026-12-17T08:48:05.492Z",
+    "lastFen": "6Q1/1k5P/p1n5/Kp6/6B1/8/8/8 w - - 1 1"
   }
 }
