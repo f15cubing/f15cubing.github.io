@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-17T12:56:45.725Z",
+  "fetchedAt": "2026-12-18T12:37:37.043Z",
   "game": {
-    "id": "3nJYOZM1",
-    "url": "https://lichess.org/3nJYOZM1",
-    "colour": "black",
+    "id": "W4Xf6UPj",
+    "url": "https://lichess.org/W4Xf6UPj",
+    "colour": "white",
     "won": true,
-    "myRating": 1190,
-    "opponent": "nanoDanya",
-    "opponentRating": 1626,
+    "myRating": 1072,
+    "opponent": "Trainer-Bot",
+    "opponentRating": 1274,
     "opponentTitle": "BOT",
-    "speed": "rapid",
+    "speed": "blitz",
     "status": "mate",
-    "playedAt": "2026-12-17T08:48:05.492Z",
-    "lastFen": "6Q1/1k5P/p1n5/Kp6/6B1/8/8/8 w - - 1 1"
+    "playedAt": "2026-12-18T10:30:42.956Z",
+    "lastFen": "8/1R4Qk/5p1p/6p1/8/P2P2P1/P1bPBK2/2B2R2 b - - 0 1"
   }
 }
