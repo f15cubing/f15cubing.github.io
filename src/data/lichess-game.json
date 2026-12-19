@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-18T12:37:37.043Z",
+  "fetchedAt": "2026-12-19T11:58:31.402Z",
   "game": {
-    "id": "W4Xf6UPj",
-    "url": "https://lichess.org/W4Xf6UPj",
-    "colour": "white",
+    "id": "IKgvnz1u",
+    "url": "https://lichess.org/IKgvnz1u",
+    "colour": "black",
     "won": true,
-    "myRating": 1072,
-    "opponent": "Trainer-Bot",
-    "opponentRating": 1274,
+    "myRating": 1373,
+    "opponent": "BubbleBot2",
+    "opponentRating": 1531,
     "opponentTitle": "BOT",
-    "speed": "blitz",
+    "speed": "bullet",
     "status": "mate",
-    "playedAt": "2026-12-18T10:30:42.956Z",
-    "lastFen": "8/1R4Qk/5p1p/6p1/8/P2P2P1/P1bPBK2/2B2R2 b - - 0 1"
+    "playedAt": "2026-12-19T10:10:10.377Z",
+    "lastFen": "R7/pp6/6b1/3p4/1kn5/r7/K7/8 w - - 22 1"
   }
 }
