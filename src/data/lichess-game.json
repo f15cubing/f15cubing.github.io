@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-22T13:55:25.692Z",
+  "fetchedAt": "2026-12-23T13:41:06.467Z",
   "game": {
-    "id": "S5IFIhma",
-    "url": "https://lichess.org/S5IFIhma",
+    "id": "VodgypVB",
+    "url": "https://lichess.org/VodgypVB",
     "colour": "white",
     "won": true,
-    "myRating": 1219,
-    "opponent": "nanoDanya",
-    "opponentRating": 1658,
+    "myRating": 1057,
+    "opponent": "CForge_Aegis",
+    "opponentRating": 1741,
     "opponentTitle": "BOT",
-    "speed": "rapid",
-    "status": "mate",
-    "playedAt": "2026-12-22T10:31:35.440Z",
-    "lastFen": "7k/7Q/8/7p/8/K2B4/PP3PPP/R6R b - - 1 1"
+    "speed": "blitz",
+    "status": "outoftime",
+    "playedAt": "2026-12-23T09:20:35.030Z",
+    "lastFen": "r2qkbnr/1ppb1ppp/4p3/8/p1QP4/4P3/PP3PPP/RNB1K1NR b KQkq - 0 1"
   }
 }
