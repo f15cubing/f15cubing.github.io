@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-23T13:41:06.467Z",
+  "fetchedAt": "2026-12-24T13:46:33.661Z",
   "game": {
-    "id": "VodgypVB",
-    "url": "https://lichess.org/VodgypVB",
+    "id": "8T0RcnM3",
+    "url": "https://lichess.org/8T0RcnM3",
     "colour": "white",
     "won": true,
-    "myRating": 1057,
-    "opponent": "CForge_Aegis",
-    "opponentRating": 1741,
+    "myRating": 1392,
+    "opponent": "maia1",
+    "opponentRating": 1683,
     "opponentTitle": "BOT",
-    "speed": "blitz",
-    "status": "outoftime",
-    "playedAt": "2026-12-23T09:20:35.030Z",
-    "lastFen": "r2qkbnr/1ppb1ppp/4p3/8/p1QP4/4P3/PP3PPP/RNB1K1NR b KQkq - 0 1"
+    "speed": "bullet",
+    "status": "mate",
+    "playedAt": "2026-12-24T10:00:38.970Z",
+    "lastFen": "7Q/8/4N3/8/3P3k/4P2P/PP4K1/8 b - - 1 1"
   }
 }
