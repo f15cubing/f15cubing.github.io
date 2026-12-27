@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-26T12:56:38.139Z",
+  "fetchedAt": "2026-12-27T13:08:24.707Z",
   "game": {
-    "id": "ZT1XysfV",
-    "url": "https://lichess.org/ZT1XysfV",
-    "colour": "black",
+    "id": "RZFJ9v7R",
+    "url": "https://lichess.org/RZFJ9v7R",
+    "colour": "white",
     "won": true,
-    "myRating": 1383,
-    "opponent": "turochamp-2ply",
-    "opponentRating": 1515,
+    "myRating": 1196,
+    "opponent": "BubbleBot2",
+    "opponentRating": 1472,
     "opponentTitle": "BOT",
-    "speed": "bullet",
+    "speed": "rapid",
     "status": "mate",
-    "playedAt": "2026-12-26T10:24:28.544Z",
-    "lastFen": "r1b2k2/ppN2pp1/8/1P6/P3P3/4qPn1/3r4/2R3K1 w - - 0 1"
+    "playedAt": "2026-12-27T08:52:50.665Z",
+    "lastFen": "8/6Qk/1p4pB/7p/2P5/8/PPPK1PPP/R6R b - - 4 1"
   }
 }
