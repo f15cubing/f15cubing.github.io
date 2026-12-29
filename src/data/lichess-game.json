@@ -1,17 +1,17 @@
 {
-  "fetchedAt": "2026-12-28T16:29:59.318Z",
+  "fetchedAt": "2026-12-29T14:57:21.868Z",
   "game": {
-    "id": "XgML0BEJ",
-    "url": "https://lichess.org/XgML0BEJ",
-    "colour": "white",
+    "id": "AaoIW4Wk",
+    "url": "https://lichess.org/AaoIW4Wk",
+    "colour": "black",
     "won": true,
-    "myRating": 1377,
-    "opponent": "astenehbot",
-    "opponentRating": 2955,
+    "myRating": 1198,
+    "opponent": "nanoDanya",
+    "opponentRating": 1588,
     "opponentTitle": "BOT",
-    "speed": "bullet",
+    "speed": "rapid",
     "status": "outoftime",
-    "playedAt": "2026-12-28T11:55:07.356Z",
-    "lastFen": "r1bqk2r/1pp2ppp/5n2/p1bpn3/8/7N/PPP1PPPP/RNBQKB1R b KQkq - 3 1"
+    "playedAt": "2026-12-29T11:04:50.374Z",
+    "lastFen": "1r3k2/1p1n1prp/p7/5R2/8/1BP3P1/PP5P/7K w - - 5 1"
   }
 }
